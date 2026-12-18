@@ -188,7 +188,7 @@ public class Main {
 				.setDefault("3.")
 				.setRequired(false)
 				.setLongFlag("delta-out");
-        deltaIn.setHelp("Bias for choosing nodes from out-degree distribution.");    
+        deltaOut.setHelp("Bias for choosing nodes from out-degree distribution.");    
         jsap.registerParameter(deltaOut);  
         
         FlaggedOption networkType = new FlaggedOption("networkType")
